@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eyes Wide Shut (1999) — análisis</title>
+<meta name="description" content="Análisis de Eyes Wide Shut: las dos fiestas, Fidelio, por qué no hay que creerse a Ziegler, y lo que significa el último «fuck».">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0c14; --card:#12151e; --ink:#f0e6d4; --mute:#9a8f7c;
+  --line:#2a2833; --gold:#c9a45c; --wine:#8b2e3a; --dim:#6e675c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold)}
+nav{position:sticky;top:0;z-index:20;background-color:#0a0c14;background:#0a0c14;color:var(--mute);border-bottom:1px solid var(--line)}
+nav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:.05rem;list-style:none;margin:0 auto;padding:.35rem .5rem;max-width:40rem;font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;font-weight:600}
+nav a{color:#9a8f7c;text-decoration:none;padding:.38rem .45rem;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+.hero{position:relative;min-height:58vw;max-height:420px;overflow:hidden;background:#000}
+.hero img{width:100%;height:100%;object-fit:cover;min-height:260px;filter:saturate(.9) contrast(1.04)}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,20,.1) 18%,rgba(10,12,20,.88) 88%,var(--bg))}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;max-width:40rem;margin:0 auto;padding:0 1.15rem 1.1rem}
+.kicker{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 .35rem}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.2rem,9vw,3.4rem);line-height:.94;font-weight:600;letter-spacing:-.02em;margin:0}
+.wrap{max-width:40rem;margin:0 auto;padding:0 1.15rem 4.2rem}
+.deck{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.28rem;line-height:1.35;font-weight:500;margin:1.15rem 0 1rem;color:#f3eadc}
+.meta{font-size:.82rem;color:var(--mute);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.75rem 0;margin:0 0 1.4rem}
+.warn{background:#18141a;border:1px solid #3a2e28;color:#e6c9a4;padding:.7rem .9rem;font-size:.92rem;margin:0 0 1.6rem}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin:0 0 1.6rem}
+@media(min-width:560px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);padding:.75rem .8rem}
+.stat b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.4rem;line-height:1;font-weight:600;margin:.15rem 0 .2rem}
+.stat span{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);font-weight:600}
+.stat em{font-style:normal;color:var(--mute);font-size:.82rem}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.7rem;line-height:1.15;font-weight:600;margin:2.3rem 0 .6rem;letter-spacing:-.015em}
+h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.2rem;margin:1.45rem 0 .35rem;font-weight:600}
+p{margin:0 0 1rem}
+.fig{margin:1.4rem 0 1.5rem}
+.fig img{width:100%;border:1px solid var(--line)}
+.fig figcaption{font-size:.78rem;color:var(--dim);padding:.45rem 0 0}
+.call{border-left:3px solid var(--gold);padding:.1rem 0 .1rem .9rem;margin:1.2rem 0 1.3rem;color:#f0e6d4}
+.cast{display:grid;grid-template-columns:1fr 1fr;gap:.45rem .8rem;font-size:.92rem;margin:0 0 1.2rem}
+.cast b{font-weight:600}
+.ok b{color:#8fbf8a}
+.no b{color:#d07a68}
+footer{margin-top:2.6rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--dim);font-size:.86rem}
+.src a{word-break:break-word}
+.rule{height:1px;background:var(--line);border:0;margin:1.6rem 0}
+</style>
+</head>
+<body>
+<nav>
+  <ul>
+    <li><a href="#toma">Resumen</a></li>
+    <li><a href="#trama">Qué pasa</a></li>
+    <li><a href="#fiesta">Fiestas</a></li>
+    <li><a href="#ziegler">Ziegler</a></li>
+    <li><a href="#final">Final</a></li>
+    <li><a href="#veredicto">Veredicto</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <img src="mask.jpg" alt="Máscara veneciana sobre una almohada, árbol de Navidad al fondo">
+  <div class="veil"></div>
+  <div class="cap">
+    <p class="kicker">Kubrick · 1999 · 159 min</p>
+    <h1>Eyes Wide Shut</h1>
+  </div>
+</header>
+
+<article class="wrap">
+<p class="deck">No es una película de sexo. Es un médico de Manhattan al que su mujer le cuenta una fantasía y se le viene el mundo abajo. Pasa dos noches por Nueva York que parecen un sueño. Es la última de Kubrick: la entregó al estudio y se murió a los seis días.</p>
+<p class="meta">Stanley Kubrick, 1999 · de <em>Traumnovelle</em> (Schnitzler, 1926) · análisis, agosto 2026 · spoilers de toda la peli</p>
+
+<p class="warn">Si no la has visto, cierra esta página. Aquí se cuenta el final, la orgía y la última palabra. Si ya la viste, sigue.</p>
+
+<div class="stats">
+  <div class="stat"><span>Presupuesto → taquilla</span><b>65 → 162 M$</b><em>su película más taquillera</em></div>
+  <div class="stat"><span>Crítica</span><b>77% / 69</b><em>RT · Metacritic</em></div>
+  <div class="stat"><span>Rodaje</span><b>400 días</b><em>récord Guinness</em></div>
+  <div class="stat"><span>Contraseña</span><b>Fidelio</b><em>fidelidad, para entrar</em></div>
+</div>
+
+<h2 id="toma">Resumen</h2>
+<p>Bill Harford se cree un tío que controla su vida: es médico de gente rica y en una fiesta le sonríen dos modelos. Alice, colocada, le cuenta que en unas vacaciones vio a un oficial de marina y que por una noche con él habría dejado a Bill y a su hija. No pasó nada. A Bill le destroza igual. Se pasa dos noches buscando una aventura para desquitarse. No llega a acostarse con nadie. Entra en una mansión donde la gente más poderosa de la ciudad hace una orgía con máscaras. Lo pillan y lo echan con una amenaza. Ziegler, su paciente rico, le da una explicación que lo deja todo atado. En casa, la máscara aparece en la cama. Alice dice que lo que tienen que hacer es follar.</p>
+<p>En 1999 mucha gente la tomó por un thriller erótico que se quedaba a medias. Warner la vendió así. Kubrick no hizo eso. Hizo una película sobre mirar y no querer ver (el título ya lo dice) y sobre un matrimonio que solo habla de verdad cuando ya se ha roto algo.</p>
+
+<h2 id="trama">Qué pasa</h2>
+<p>Nueva York, Navidad. Bill y Alice van a una fiesta en casa de Victor Ziegler, un banquero que es paciente de Bill. Un húngaro, Sandor, intenta ligar con Alice en el baile. Dos modelos intentan ligar con Bill. Ziegler lo llama arriba: Mandy, una chica con la que estaba follando, se ha puesto ciega de coca y heroína. Bill la reanima.</p>
+<p>Vuelven a casa, se acuestan, se fuman un porro. Alice le suelta lo del oficial. Bill acaba de decir que las mujeres no hacen esas cosas. Se queda hundido.</p>
+<p>Lo llaman: se ha muerto un paciente. La hija del muerto, Marion, le dice que está enamorada de él, aunque se va a casar con otro. Bill se va. Sale a la calle. Unos tíos le llaman maricón. Conoce a Domino, una prostituta. Están a punto de acostarse. Llama Alice. Bill paga y se marcha. Al día siguiente se entera de que Domino tiene VIH. Si se hubiera quedado, podría haber acabado muy mal.</p>
+<p>En un club de jazz, Nick Nightingale (un compañero de medicina que ahora toca el piano) le cuenta que tiene un trabajo privado: tocar con los ojos tapados, en una casa a la que se entra con contraseña. Bill alquila una capa y una máscara en una tienda de disfraces, Rainbow Fashions. El dueño, Milich, pilla a su hija adolescente con dos hombres japoneses. Al día siguiente, el mismo Milich se la ofrece a Bill.</p>
+<p>Bill llega a Somerton. Hay un ritual, máscaras, un hombre con capa roja. Le piden una segunda contraseña que no tiene. Lo descubren. Una mujer enmascarada se ofrece en su lugar. Lo echan y le dicen que no cuente nada. En casa, Alice se ríe dormida. Luego le cuenta el sueño: se tiraba al oficial y a medio mundo, y se reía de Bill.</p>
+<p>Nick desaparece. En Somerton le dejan un sobre: que no investigue más. En el periódico sale que Mandy ha muerto de sobredosis. Bill la ve en el depósito de cadáveres. Ziegler lo llama, admite que estaba en la orgía, dice que todo era teatro para asustarlo, que Nick está bien en Seattle, que Mandy era yonqui y que la puerta de su habitación estaba cerrada por dentro. Bill vuelve a casa. La máscara está en la almohada de Alice. Se viene abajo y le cuenta todo. Al día siguiente van a una juguetería con su hija. Alice dice que deberían estar agradecidos, que ningún sueño es solo un sueño, y que ahora hay que hacer una cosa. Bill pregunta qué. Ella dice: <em>Fuck.</em></p>
+
+<div class="cast">
+  <div><b>Tom Cruise</b> — Bill</div>
+  <div><b>Nicole Kidman</b> — Alice</div>
+  <div><b>Sydney Pollack</b> — Ziegler</div>
+  <div><b>Todd Field</b> — Nick</div>
+  <div><b>Vinessa Shaw</b> — Domino</div>
+  <div><b>Julienne Davis</b> — Mandy</div>
+  <div><b>Leon Vitali</b> — Capa roja</div>
+  <div><b>Cate Blanchett</b> — voz de la mujer (sin crédito)</div>
+</div>
+
+<figure class="fig">
+  <img src="street.jpg" alt="Calle de Nueva York de noche, taxi amarillo, escaparate de Navidad">
+  <figcaption>En la novela de Schnitzler todo pasa en el Carnaval de Viena. Kubrick lo cambia a Navidad. Las luces cálidas esconden lo mismo.</figcaption>
+</figure>
+
+<h2 id="fiesta">Hay dos fiestas y son la misma</h2>
+<p>La de Ziegler es champán, árbol de Navidad y de fondo <em>When I Fall in Love</em>, mientras Sandor le dice a Alice que el matrimonio es una cárcel. Arriba, una chica desnuda a punto de morirse. Abajo, Bill todavía se cree un invitado más.</p>
+<p>Somerton es esa misma fiesta, pero sin el disfraz de Navidad. La misma gente, las mismas mujeres usadas como objetos, ahora con máscara. Bill entra porque es el médico de los ricos y porque Nick le pasó la contraseña. Cree que con eso ya está dentro. El de la capa roja le pide una segunda contraseña que no existe. Luego Ziegler se lo confirma: te pillamos en cuanto cruzaste la puerta. El sacrificio de la mujer, dice, era parte del montaje.</p>
+<blockquote class="call">Fidelio es una ópera de Beethoven. En ella, una mujer se disfraza de hombre para sacar a su marido de la cárcel. En la película, la contraseña significa fidelidad… y sirve para entrar a una orgía. Kubrick no lo esconde.</blockquote>
+<p>En la novela la contraseña era «Dinamarca», el país del soldado del que soñaba la mujer. Kubrick la cambia a Fidelio. Quiere que oigas esa palabra cada vez que Bill hace lo contrario de lo que predica.</p>
+<p>La orgía no está para excitarte. Kubrick la ensayó durante meses con la coreógrafa Yolande Snaith para que quedara a medias entre el porno y un rito. En Estados Unidos, Warner tapó los cuerpos con figuras digitales para que la película tuviera calificación para menores acompañados. Roger Ebert dijo que eso era hipocresía de la censura. Tiene razón: ves menos y se entiende peor. Mejor el corte sin censura.</p>
+
+<h2>De qué va de verdad</h2>
+<p>No va de los Illuminati. La mansión que sale (Mentmore Towers) fue de los Rothschild, y hay quien se pone a contar símbolos masónicos. La película te deja ir por ahí porque Somerton parece eso. Pero a Kubrick le importa más otra cosa: cómo te sientes cuando creías formar parte de ese mundo y te demuestran que no. La conspiración que sí está en la peli es más simple: dinero, silencio, chicas que se mueren de sobredosis y un rico que te dice que no mires. No hace falta ningún pentagrama.</p>
+<p>Va de celos. Alice no se acostó con nadie. Eso es lo que destroza a Bill. Él sí puede imaginarse que una mujer le ofrece el cuerpo: le pasa todo el rato (las modelos, Marion, Domino, Sally). Lo que no puede imaginarse es que su mujer desee a otro. La escena del porro es de las mejores que se han rodado sobre un matrimonio. Kidman no desvía la mirada. Cruise se queda con cara de no entender nada, y eso es exactamente el personaje.</p>
+<p>Va de clase. Bill es personal de servicio con un traje caro. Ziegler es el dueño de la casa. Un crítico, Randy Rasmussen, dice que Ziegler es la peor versión de Bill: el mismo truco que Quilty en <em>Lolita</em> o Grady en <em>El resplandor</em>. Encaja. Ziegler no es un dios secreto. Es el paciente que te llama a las tres de la mañana y espera que cierres la boca.</p>
+<p>Y va de las mujeres que acaban pagándolo. Mandy aparece tres veces: en la cama de Ziegler, en la orgía y en el depósito. Domino tiene VIH. Marion se casa con alguien a quien no quiere. En la tienda de disfraces, Milich pasa en un día de padre enfadado a ofrecer a su propia hija. Alice es la única que dice en voz alta lo que desea y sigue viva. Bill recorre una ciudad llena de mujeres a las que casi puede comprar y con las que nunca llega a acostarse.</p>
+
+<figure class="fig">
+  <img src="mansion.jpg" alt="Salón de mansión vacío, máscaras en una mesa, una capa roja en una silla">
+  <figcaption>Una capa roja vacía. En la peli, el que dirige el ritual casi no tiene cara.</figcaption>
+</figure>
+
+<h2 id="ziegler">No te creas a Ziegler</h2>
+<p>La escena del billar está hecha para convencerte. Dura bastante. Pollack habla suave, es cínico, te llama por tu nombre. Te cuenta una historia con todos los cabos atados: era teatro, Mandy era yonqui, Nick está en Seattle, tú quédate quieto. Es la explicación que un rico le da a su médico para que se vaya a dormir.</p>
+<p>La película lleva dos horas enseñándote a no fiarte de los tipos que hablan muy fino en salones grandes. Que Mandy reconociera a Bill con máscara no encaja. Que muera esa misma noche, tampoco. A Nick se lo llevan dos tipos; el recepcionista que interpreta Alan Cumming (hizo seis pruebas para ese papel) no parece estar mintiendo. Ziegler se contradice: no dormirías si supieras quiénes son / no fue nada, solo un susto.</p>
+<p>Ebert preguntaba si Bill puede creerse la versión de Victor. La película no contesta. Ese es el verdadero final, no el de la juguetería. Kubrick inventa a Ziegler (en la novela de Schnitzler no existe) para que alguien te suelte la versión oficial. Tú decides si te la crees.</p>
+<p>¿Quién pone la máscara en la almohada? Hay tres teorías: Alice, para obligarlo a hablar; la sociedad secreta, como aviso; o es el sueño de Bill y no estaba ahí. Da igual. Está en la cama. La máscara ha vuelto a su casa. Bill llora porque por fin ve su matrimonio sin la pose de «nosotros no somos así».</p>
+
+<h2 id="final">El último plano no es el sexo</h2>
+<p>Helena, la hija, quiere un carrito de bebé. Luego se pierde entre los peluches. Bill y Alice hablan de salvar el matrimonio en una juguetería: una tienda llena de cosas falsas. La escena se rodó en Hamleys, en Londres, haciéndose pasar por FAO Schwarz de Nueva York. Toda la película es eso: Londres fingiendo ser Nueva York. Ebert pensó que era un final feliz de manual. Al revés: los deja comprando juguetes como si nada, mientras Alice se niega a hablar de amor eterno.</p>
+<p>«Ningún sueño es solo un sueño.» No es una frase bonita. Es el resumen. La fantasía del oficial cambió la casa. Las dos noches de Bill, aunque no se acostara con nadie, también. Alice dice que ahora están despiertos, y ojalá por mucho tiempo.</p>
+<p>Y entonces dice <em>fuck</em>. No es un chiste sucio ni un «a follar y se acabó». Alice deja de hablar de amor, de para siempre y de la verdad de toda una vida, y nombra lo único que todavía pueden hacer dos personas que ya no pueden hacerse trampas. No es el sexo de Somerton. Es lo contrario. Hay quien lo lee como cinismo. Hay quien lo lee como la única promesa que les queda. Las dos lecturas valen. Kubrick se muere y te deja esa palabra.</p>
+
+<h2 id="veredicto">¿Merece la pena?</h2>
+<p class="ok"><b>Sí, y cada vez más.</b> En 1999 parecía lenta, fría, un Cruise perdido. Ahora se ve lo que es: la historia de un hombre decente que no soporta no ser el centro. La fotografía (Larry Smith: lámparas chinas y un revelado que hace más fuertes las luces de Navidad). El vals de Shostakovich al empezar. El piano de Ligeti cada vez que algo va mal. Kidman. Pollack. El plano de la máscara en la cama, que dice más que cualquier discurso.</p>
+<p class="no"><b>El segundo día se hace pesado.</b> Hotel, tienda, mansión, depósito, billar: se nota el esquema. Las calles de Greenwich Village son un decorado de los estudios Pinewood y a veces se nota. También es a propósito (la ciudad como un sueño), pero te puede sacar de la peli. Y si ves el corte americano, con los cuerpos tapados, es como verla con la mano delante.</p>
+<p><em>Cahiers du Cinéma</em> la eligió como la mejor película del año. En Estados Unidos costó más. Habían vendido a Cruise y Kidman desnudos y lo que llegó fue un marido dando vueltas por la ciudad. Eso es la película. Los ojos abiertos, y cerrados a propósito.</p>
+<p>Si al salir pensaste sobre todo en la orgía, mírala otra vez y fíjate en quién entra, quién sale y quién acaba pagándolo. Si pensaste en Alice, ibas bien.</p>
+
+<hr class="rule">
+<h2 id="src">Fuentes</h2>
+<p class="src">Créditos e historia: <a href="https://en.wikipedia.org/wiki/Eyes_Wide_Shut">Wikipedia</a>. Final: <a href="https://www.slashfilm.com/665800/eyes-wide-shut-ending-explained-no-dream-is-ever-just-a-dream/">SlashFilm</a>. Ziegler y si creerle: Roger Ebert (1999). Contraseña y cambios respecto a Schnitzler: Jonathan Rosenbaum / Wikipedia. Ziegler como la peor versión de Bill: Randy Rasmussen. Críticas: RT 77%, Metacritic 69, <em>Cahiers</em> n.º 1 de 1999. Las fotos de esta página son originales, no de la película.</p>
+
+<footer>
+Página temporal. No tiene nada que ver con Warner ni con la familia de Kubrick. La contraseña no funciona.
+</footer>
+</article>
+</body>
+</html>
